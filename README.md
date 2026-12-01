@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/stats.png" alt="12 public projects, 5 React Native apps, 6 Flutter and Dart projects, English and Arabic layouts" width="100%"></p>
 
-<p align="center"><img src="assets/skills.png" alt="Skills: Flutter, Dart, React Native, TypeScript, Redux Toolkit, React Navigation, SQLite, Firebase, Figma" width="100%"></p>
+<p align="center"><img src="assets/skills.png" alt="Skills: Flutter, Dart, React Native, TypeScript, Swift, Kotlin, Redux Toolkit, React Navigation, SQLite, Firebase, Figma" width="100%"></p>
 <p align="center"><sub>Also listed: Swift and Kotlin (no projects here yet)</sub></p>
 
 <h2 align="center">Featured projects</h2>
