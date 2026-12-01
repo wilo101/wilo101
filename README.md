@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/stats.png" alt="12 public projects, 5 React Native apps, 6 Flutter and Dart projects, English and Arabic layouts" width="100%"></p>
 
-<p align="center"><img src="assets/skills.svg?v=2" alt="Skills: Flutter, Dart, React Native, TypeScript, Redux Toolkit, Provider, Firebase, SQLite, Jest, Swift, Kotlin, Figma and more" width="100%"></p>
+<p align="center"><img src="assets/skills.svg?v=3" alt="Skills: Flutter, Dart, React Native, TypeScript, Redux Toolkit, Provider, Firebase, SQLite, Jest, Swift, Kotlin, Figma and more" width="100%"></p>
 
 <h2 align="center">Featured projects</h2>
 <p align="center"><sub>Personal builds with sample data. No real clients, payments or users. Payment flows run in test mode only. Design references are credited in each repo's CREDITS.md.</sub></p>
