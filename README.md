@@ -5,7 +5,6 @@
 <p align="center"><img src="assets/stats.png" alt="12 public projects, 5 React Native apps, 6 Flutter and Dart projects, English and Arabic layouts" width="100%"></p>
 
 <p align="center"><img src="assets/skills.png" alt="Skills: Flutter, Dart, React Native, TypeScript, Swift, Kotlin, Redux Toolkit, React Navigation, SQLite, Firebase, Figma" width="100%"></p>
-<p align="center"><sub>Also listed: Swift and Kotlin (no projects here yet)</sub></p>
 
 <h2 align="center">Featured projects</h2>
 <p align="center"><sub>Personal builds with sample data. No real clients, payments or users. Payment flows run in test mode only. Design references are credited in each repo's CREDITS.md.</sub></p>
@@ -31,45 +30,3 @@
 </p>
 
 <p align="center">Open to Flutter, React Native and front-end roles &nbsp;·&nbsp; <a href="https://github.com/wilo101?tab=repositories">All repositories</a></p>
-
-<details><summary>Previous profile content (kept)</summary>
-
-
-<div align="center">
-
-<img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6366F1,60:22C55E,100:06B6D4&section=header&animation=fadeIn" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=22&pause=900&color=6366F1&center=true&vCenter=true&width=780&lines=Mobile+App+Developer+•+Flutter+%26+React+Native+•+Firebase+%26+AI;From+flows+and+systems+to+production+builds)](https://github.com/wilo101)
-
-### Abdelrahman Walaa
-
-Mobile App Developer · Flutter & React Native · Firebase & AI
-
-[<img src="https://skillicons.dev/icons?i=flutter,dart,figma,firebase,react,vite,tailwindcss,js,ts,git,github&theme=light&perline=11" alt="Skills" />](https://skillicons.dev)
-
-<br />
-
-[**Featured work →**](#featured-work) · [**All repos**](https://github.com/wilo101?tab=repositories)
-
-<img width="100%" alt="divider" src="https://capsule-render.vercel.app/api?type=rect&height=12&color=0:6366F1,50:22C55E,100:06B6D4&section=footer" />
-
-</div>
-
----
-
-### Highlights
-
-#### 🎓 Graduation project — capstone web app
-Design → build → deploy: UX flow, cohesive UI surface, shipped front‑end on GitHub Pages.  
-[![Live](https://img.shields.io/badge/Live%20demo-6366F1?style=flat&logo=googlechrome&logoColor=white)](https://wilo101.github.io/GraduationProject/)
-[![Code](https://img.shields.io/badge/Code-0F172A?style=flat&logo=github&logoColor=white)](https://github.com/wilo101/GraduationProject)
-
----
-
-### Right now
-
-- Shipping Flutter mobile apps *(UX → implementation)*  
-- Building frontend web projects *(React, Vite, Tailwind)*  
-- Open to **Flutter**, **Frontend**, and **React Native** roles
-
-</details>
