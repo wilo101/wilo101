@@ -14,6 +14,21 @@ Design references are credited in each repo's `CREDITS.md`.
 
 **Skills:** React Native, Flutter, TypeScript, Dart, Swift, Kotlin, Redux Toolkit, React Navigation, SQLite, Firebase, Figma.
 
+### More projects
+
+Earlier personal builds, also with sample data and no real clients or users. Each repo says what is and is not tested.
+
+**Flutter and Dart builds, late November**
+
+| Project | What it is |
+| --- | --- |
+| [auric-wallet-flutter](https://github.com/wilo101/auric-wallet-flutter) | Finance demo: dark editorial UI, validated local transfers, tests. No real banking |
+| [luma-care-flutter](https://github.com/wilo101/luma-care-flutter) | Appointment-booking demo with fictional providers and local persistence |
+| [relay-dart-backend](https://github.com/wilo101/relay-dart-backend) | Dart (shelf) REST backend for the Pulse and Focus Desk apps |
+| [pulse-dashboard-flutter-web](https://github.com/wilo101/pulse-dashboard-flutter-web) | Flutter Web admin dashboard: orders, customers, roles, tests |
+| [focus-desk-flutter-desktop](https://github.com/wilo101/focus-desk-flutter-desktop) | Flutter desktop focus timer with offline-first sync |
+| [ledgerline-dart-cli](https://github.com/wilo101/ledgerline-dart-cli) | Personal ledger in Dart: CLI plus its own HTTP service |
+
 ---
 
 
@@ -54,3 +69,4 @@ Design → build → deploy: UX flow, cohesive UI surface, shipped front‑end o
 - Shipping Flutter mobile apps *(UX → implementation)*  
 - Building frontend web projects *(React, Vite, Tailwind)*  
 - Open to **Flutter**, **Frontend**, and **React Native** roles
+
