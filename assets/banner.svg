@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-label="Abdelrahman Walaa, mobile app developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#101a3a"/></linearGradient>
+<radialGradient id="a"><stop offset="0" stop-color="#6366f1" stop-opacity=".75"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+<radialGradient id="b"><stop offset="0" stop-color="#22c55e" stop-opacity=".6"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+<radialGradient id="c"><stop offset="0" stop-color="#06b6d4" stop-opacity=".55"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#6366f1"/><stop offset=".5" stop-color="#22c55e"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/>
+<circle r="380" fill="url(#a)"><animate attributeName="cx" values="1250;1050;1250" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="40;200;40" dur="14s" repeatCount="indefinite"/></circle>
+<circle r="340" fill="url(#b)"><animate attributeName="cx" values="120;360;120" dur="17s" repeatCount="indefinite"/><animate attributeName="cy" values="520;380;520" dur="17s" repeatCount="indefinite"/></circle>
+<circle r="300" fill="url(#c)"><animate attributeName="cx" values="1500;1300;1500" dur="19s" repeatCount="indefinite"/><animate attributeName="cy" values="480;330;480" dur="19s" repeatCount="indefinite"/></circle>
+<g font-family="Helvetica, Arial, sans-serif" fill="#f2f4f8">
+<text x="110" y="150" font-size="28" letter-spacing="7" fill="#9fb0ff">PORTFOLIO</text>
+<text x="110" y="270" font-size="108" font-weight="700"><animateTransform attributeName="transform" type="translate" from="-30 0" to="0 0" dur="1s" begin="0.5s" fill="freeze"/>Abdelrahman Walaa</text>
+<text x="110" y="340" font-size="42" fill="#d5dbef">Mobile app developer  ·  Flutter and React Native</text>
+<text x="110" y="400" font-size="31" fill="#8f9bc0">Cairo, Egypt  ·  B.Sc. Computer Science, MUST 2026</text>
+</g>
+<rect x="110" y="440" width="0" height="6" rx="3" fill="url(#line)"><animate attributeName="width" from="0" to="520" dur="1.6s" begin="1.6s" fill="freeze"/></rect>
+</svg>
