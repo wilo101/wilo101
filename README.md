@@ -1,36 +1,38 @@
-## Recent builds
+<p align="center"><img src="assets/banner.svg" alt="Abdelrahman Walaa, mobile app developer, Cairo" width="100%"></p>
 
-Personal builds with sample data. Each one is an original app made as a portfolio piece: no real clients, no real payments, no live users. Payment flows run in test mode only, and every repo says what is and is not tested.
+<p align="center">I build mobile apps from the first flow to a tested build. Most recent work is personal portfolio projects with sample data, and every repo says plainly what is and is not tested.</p>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [velora-rn-finance](https://github.com/wilo101/velora-rn-finance) | Personal finance app: cards, transfers, analytics | React Native, TypeScript |
-| [redthread-rn-shop](https://github.com/wilo101/redthread-rn-shop) | Fashion shopping app: browse, bag, checkout | React Native, TypeScript |
-| [wiqaya-rn-insurance](https://github.com/wilo101/wiqaya-rn-insurance) | Health insurance app: policies, claims, hospitals | React Native, TypeScript |
-| [revline-rn-vehicles](https://github.com/wilo101/revline-rn-vehicles) | Vehicle marketplace and garage app | React Native, TypeScript |
-| [tnc-rn-carparts](https://github.com/wilo101/tnc-rn-carparts) | Car parts store app: catalogue, cart, orders | React Native, TypeScript |
+<p align="center"><img src="assets/stats.png" alt="12 public projects, 5 React Native apps, 6 Flutter and Dart projects, English and Arabic layouts" width="100%"></p>
 
-Design references are credited in each repo's `CREDITS.md`.
+<p align="center"><img src="assets/skills.png" alt="Skills: Flutter, Dart, React Native, TypeScript, Redux Toolkit, React Navigation, SQLite, Firebase, Figma" width="100%"></p>
+<p align="center"><sub>Also listed: Swift and Kotlin (no projects here yet)</sub></p>
 
-**Skills:** React Native, Flutter, TypeScript, Dart, Swift, Kotlin, Redux Toolkit, React Navigation, SQLite, Firebase, Figma.
+<h2 align="center">Featured projects</h2>
+<p align="center"><sub>Personal builds with sample data. No real clients, payments or users. Payment flows run in test mode only. Design references are credited in each repo's CREDITS.md.</sub></p>
 
-### More projects
+<p align="center">
+<a href="https://github.com/wilo101/velora-rn-finance"><img src="assets/card_velora.png" width="49%" alt="velora-rn-finance"></a>
+<a href="https://github.com/wilo101/redthread-rn-shop"><img src="assets/card_redthread.png" width="49%" alt="redthread-rn-shop"></a>
+<a href="https://github.com/wilo101/wiqaya-rn-insurance"><img src="assets/card_wiqaya.png" width="49%" alt="wiqaya-rn-insurance"></a>
+<a href="https://github.com/wilo101/revline-rn-vehicles"><img src="assets/card_revline.png" width="49%" alt="revline-rn-vehicles"></a>
+<a href="https://github.com/wilo101/tnc-rn-carparts"><img src="assets/card_tnc.png" width="49%" alt="tnc-rn-carparts"></a>
+<a href="https://github.com/wilo101/GraduationProject"><img src="assets/card_augustus.png" width="49%" alt="Augustus OS"></a>
+</p>
 
-Earlier personal builds, also with sample data and no real clients or users. Each repo says what is and is not tested.
+<h2 align="center">More projects</h2>
 
-**Flutter and Dart builds, late November**
+<p align="center">
+<a href="https://github.com/wilo101/auric-wallet-flutter"><img src="assets/card_auric.png" width="49%" alt="auric-wallet-flutter"></a>
+<a href="https://github.com/wilo101/luma-care-flutter"><img src="assets/card_luma.png" width="49%" alt="luma-care-flutter"></a>
+<a href="https://github.com/wilo101/relay-dart-backend"><img src="assets/card_relay.png" width="49%" alt="relay-dart-backend"></a>
+<a href="https://github.com/wilo101/pulse-dashboard-flutter-web"><img src="assets/card_pulse.png" width="49%" alt="pulse-dashboard-flutter-web"></a>
+<a href="https://github.com/wilo101/focus-desk-flutter-desktop"><img src="assets/card_focus.png" width="49%" alt="focus-desk-flutter-desktop"></a>
+<a href="https://github.com/wilo101/ledgerline-dart-cli"><img src="assets/card_ledger.png" width="49%" alt="ledgerline-dart-cli"></a>
+</p>
 
-| Project | What it is |
-| --- | --- |
-| [auric-wallet-flutter](https://github.com/wilo101/auric-wallet-flutter) | Finance demo: dark editorial UI, validated local transfers, tests. No real banking |
-| [luma-care-flutter](https://github.com/wilo101/luma-care-flutter) | Appointment-booking demo with fictional providers and local persistence |
-| [relay-dart-backend](https://github.com/wilo101/relay-dart-backend) | Dart (shelf) REST backend for the Pulse and Focus Desk apps |
-| [pulse-dashboard-flutter-web](https://github.com/wilo101/pulse-dashboard-flutter-web) | Flutter Web admin dashboard: orders, customers, roles, tests |
-| [focus-desk-flutter-desktop](https://github.com/wilo101/focus-desk-flutter-desktop) | Flutter desktop focus timer with offline-first sync |
-| [ledgerline-dart-cli](https://github.com/wilo101/ledgerline-dart-cli) | Personal ledger in Dart: CLI plus its own HTTP service |
+<p align="center">Open to Flutter, React Native and front-end roles &nbsp;·&nbsp; <a href="https://github.com/wilo101?tab=repositories">All repositories</a></p>
 
----
-
+<details><summary>Previous profile content (kept)</summary>
 
 
 <div align="center">
@@ -70,3 +72,4 @@ Design → build → deploy: UX flow, cohesive UI surface, shipped front‑end o
 - Building frontend web projects *(React, Vite, Tailwind)*  
 - Open to **Flutter**, **Frontend**, and **React Native** roles
 
+</details>
