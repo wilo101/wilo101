@@ -1,3 +1,21 @@
+## Recent builds
+
+Personal builds with sample data. Each one is an original app made as a portfolio piece: no real clients, no real payments, no live users. Payment flows run in test mode only, and every repo says what is and is not tested.
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [velora-rn-finance](https://github.com/wilo101/velora-rn-finance) | Personal finance app: cards, transfers, analytics | React Native, TypeScript |
+| [redthread-rn-shop](https://github.com/wilo101/redthread-rn-shop) | Fashion shopping app: browse, bag, checkout | React Native, TypeScript |
+| [wiqaya-rn-insurance](https://github.com/wilo101/wiqaya-rn-insurance) | Health insurance app: policies, claims, hospitals | React Native, TypeScript |
+| [revline-rn-vehicles](https://github.com/wilo101/revline-rn-vehicles) | Vehicle marketplace and garage app | React Native, TypeScript |
+| [tnc-rn-carparts](https://github.com/wilo101/tnc-rn-carparts) | Car parts store app: catalogue, cart, orders | React Native, TypeScript |
+
+Design references are credited in each repo's `CREDITS.md`.
+
+**Skills:** React Native, Flutter, TypeScript, Dart, Swift, Kotlin, Redux Toolkit, React Navigation, SQLite, Firebase, Figma.
+
+---
+
 
 
 <div align="center">
