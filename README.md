@@ -2,7 +2,7 @@
 
 <p align="center">I build mobile apps from the first flow to a tested build.</p>
 
-<p align="center"><img src="assets/stats.png" alt="12 public projects, 5 React Native apps, 6 Flutter and Dart projects, English and Arabic layouts" width="100%"></p>
+<p align="center"><img src="assets/stats.png" alt="13 public projects, 6 React Native apps, 6 Flutter and Dart projects, English and Arabic layouts" width="100%"></p>
 
 <p align="center"><img src="assets/skills.svg?v=3" alt="Skills: Flutter, Dart, React Native, TypeScript, Redux Toolkit, Provider, Firebase, SQLite, Jest, Swift, Kotlin, Figma and more" width="100%"></p>
 
