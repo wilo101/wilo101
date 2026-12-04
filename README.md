@@ -14,6 +14,7 @@
 <a href="https://github.com/wilo101/wiqaya-rn-insurance"><img src="assets/card_wiqaya.png" width="49%" alt="wiqaya-rn-insurance"></a>
 <a href="https://github.com/wilo101/revline-rn-vehicles"><img src="assets/card_revline.png" width="49%" alt="revline-rn-vehicles"></a>
 <a href="https://github.com/wilo101/tnc-rn-carparts"><img src="assets/card_tnc.png" width="49%" alt="tnc-rn-carparts"></a>
+<a href="https://github.com/wilo101/rasid-rn-wallet"><img src="assets/card_rasid.png" width="49%" alt="rasid-rn-wallet"></a>
 <a href="https://github.com/wilo101/GraduationProject"><img src="assets/card_augustus.png" width="49%" alt="Augustus OS"></a>
 </p>
 
